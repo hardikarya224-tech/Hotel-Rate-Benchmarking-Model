@@ -107,4 +107,4 @@ Possible extensions
 
 Author
 
-Hardik Arya | Pricing Analyst, travel and hospitality pricing and revenue analytics | LinkedIn: linkedin.com/in/hardik-arya-255a22392 | GitHub: hardikarya224-tech
+Hardik Arya | Pricing Analyst, travel and hospitality , pricing and revenue analytics | LinkedIn: linkedin.com/in/hardik-arya-255a22392 | GitHub: hardikarya224-tech
