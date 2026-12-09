@@ -66,45 +66,45 @@ These numbers only describe the randomly generated sample. They are not real mar
 
 Skills demonstrated
 
-Competitor and market-rate benchmarking
+*Competitor and market-rate benchmarking
 
-Excel formulas (MIN, AVERAGE, COUNTIF, COUNTIFS, AVERAGEIF, IFERROR, IF)
+*Excel formulas (MIN, AVERAGE, COUNTIF, COUNTIFS, AVERAGEIF, IFERROR, IF)
 
-Assumption-driven modelling with one adjustable input
+*Assumption-driven modelling with one adjustable input
 
-Conditional formatting, filters and a summary chart
+*Conditional formatting, filters and a summary chart
 
-Turning a price gap into a clear action flag
+*Turning a price gap into a clear action flag
 
 How to use
 
-Download Hotel_Rate_Benchmarking_Sample.xlsx.
+*Download Hotel_Rate_Benchmarking_Sample.xlsx.
 
-Open the Summary sheet and change the threshold in the yellow cell.
+*Open the Summary sheet and change the threshold in the yellow cell.
 
-Overwrite any blue rate in Rate Comparison to see the status and suggested rate update.
+*Overwrite any blue rate in Rate Comparison to see the status and suggested rate update.
 
 
 Limitations
 
-Rates are randomly generated and only for one stay date and one room type.
+*Rates are randomly generated and only for one stay date and one room type.
 
-The suggested rate is a simple demonstration rule. A real pricing decision would also consider margin, commission, demand, occupancy, cancellation terms and rate 
+*The suggested rate is a simple demonstration rule. A real pricing decision would also consider margin, commission, demand, occupancy, cancellation terms and rate 
 parity agreements.
 
-Competitor rates are treated equally. A real model might weight competitors by market share or relevance.
+*Competitor rates are treated equally. A real model might weight competitors by market share or relevance.
 
 Possible extensions
 
-Repeat the comparison across multiple stay dates and room types
+*Repeat the comparison across multiple stay dates and room types
 
-Add a margin and commission view, so a rate change shows its profit impact
+*Add a margin and commission view, so a rate change shows its profit impact
 
-Rebuild the logic in SQL or Python to handle large rate files automatically
+*Rebuild the logic in SQL or Python to handle large rate files automatically
 
-Add a Power BI dashboard on top of the results
+*Add a Power BI dashboard on top of the results
 
 
 Author
 
-Hardik Arya | Pricing Analyst, travel and hospitality pricing and revenue analytics LinkedIn: linkedin.com/in/hardik-arya-255a22392 | GitHub: hardikarya224-tech
+Hardik Arya | Pricing Analyst, travel and hospitality pricing and revenue analytics | LinkedIn: linkedin.com/in/hardik-arya-255a22392 | GitHub: hardikarya224-tech
